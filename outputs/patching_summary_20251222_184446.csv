@@ -1,0 +1,13 @@
+metric,patch_layer,n,mean,stderr
+delta_patch_layer,3,2,0.0,0.0
+delta_patch_layer,5,2,0.0,0.0
+delta_patch_layer,8,2,0.0,0.0
+delta_patch_layer,16,2,0.0,0.0
+delta_last_layer,3,2,0.0,0.0
+delta_last_layer,5,2,0.0,0.0
+delta_last_layer,8,2,0.0,0.0
+delta_last_layer,16,2,0.0,0.0
+delta_best,3,2,0.0,0.0
+delta_best,5,2,0.0,0.0
+delta_best,8,2,0.0,0.0
+delta_best,16,2,0.0,0.0

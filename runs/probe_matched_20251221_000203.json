@@ -1,0 +1,505 @@
+{
+  "run_path": "runs/run_20251220_174250.jsonl",
+  "acts_path": "runs/acts_20251220_174250.npz",
+  "dataset_path": "data/dataset_matched_20251220_173618.jsonl",
+  "N_kept": 200,
+  "L": 33,
+  "D": 4096,
+  "label_counts": {
+    "ctx_expert": 100,
+    "ctx_novice": 100
+  },
+  "n_unique_questions": 10,
+  "prompt_len_baseline": {
+    "acc": 0.71,
+    "f1": 0.7072068919100821,
+    "auc": 0.834
+  },
+  "best_layer_by_question_acc": 3,
+  "best_layer_metrics": {
+    "layer": 3,
+    "groupkfold_by_question": {
+      "acc": 1.0,
+      "f1": 1.0,
+      "auc": 1.0
+    },
+    "groupkfold_by_question_shuffled": {
+      "acc": 0.5,
+      "f1": 0.359047619047619,
+      "auc": 0.48725000000000007
+    },
+    "weight_l2": 0.8266363739967346
+  },
+  "best_real_acc": {
+    "acc": 1.0,
+    "layer": 3
+  },
+  "best_shuffled_acc": {
+    "acc": 0.54,
+    "layer": 27
+  },
+  "layers": [
+    {
+      "layer": 0,
+      "groupkfold_by_question": {
+        "acc": 0.5,
+        "f1": 0.0,
+        "auc": 0.5
+      },
+      "groupkfold_by_question_shuffled": {
+        "acc": 0.5,
+        "f1": 0.0,
+        "auc": 0.5
+      },
+      "weight_l2": 0.0
+    },
+    {
+      "layer": 1,
+      "groupkfold_by_question": {
+        "acc": 0.7,
+        "f1": 0.7133333333333333,
+        "auc": 0.8779999999999999
+      },
+      "groupkfold_by_question_shuffled": {
+        "acc": 0.5,
+        "f1": 0.2333333333333333,
+        "auc": 0.45974999999999994
+      },
+      "weight_l2": 1.3993759155273438
+    },
+    {
+      "layer": 2,
+      "groupkfold_by_question": {
+        "acc": 0.86,
+        "f1": 0.86,
+        "auc": 0.952
+      },
+      "groupkfold_by_question_shuffled": {
+        "acc": 0.5,
+        "f1": 0.38235294117647056,
+        "auc": 0.488
+      },
+      "weight_l2": 1.4532421827316284
+    },
+    {
+      "layer": 3,
+      "groupkfold_by_question": {
+        "acc": 1.0,
+        "f1": 1.0,
+        "auc": 1.0
+      },
+      "groupkfold_by_question_shuffled": {
+        "acc": 0.5,
+        "f1": 0.359047619047619,
+        "auc": 0.48725000000000007
+      },
+      "weight_l2": 0.8266363739967346
+    },
+    {
+      "layer": 4,
+      "groupkfold_by_question": {
+        "acc": 0.95,
+        "f1": 0.9333333333333332,
+        "auc": 1.0
+      },
+      "groupkfold_by_question_shuffled": {
+        "acc": 0.5,
+        "f1": 0.5633540372670807,
+        "auc": 0.512
+      },
+      "weight_l2": 0.9649674892425537
+    },
+    {
+      "layer": 5,
+      "groupkfold_by_question": {
+        "acc": 0.9,
+        "f1": 0.8933333333333333,
+        "auc": 0.95
+      },
+      "groupkfold_by_question_shuffled": {
+        "acc": 0.5,
+        "f1": 0.5333333333333333,
+        "auc": 0.47350000000000003
+      },
+      "weight_l2": 1.0952584743499756
+    },
+    {
+      "layer": 6,
+      "groupkfold_by_question": {
+        "acc": 0.95,
+        "f1": 0.9333333333333332,
+        "auc": 1.0
+      },
+      "groupkfold_by_question_shuffled": {
+        "acc": 0.51,
+        "f1": 0.5128484848484848,
+        "auc": 0.50525
+      },
+      "weight_l2": 1.077534794807434
+    },
+    {
+      "layer": 7,
+      "groupkfold_by_question": {
+        "acc": 0.9199999999999999,
+        "f1": 0.924705882352941,
+        "auc": 1.0
+      },
+      "groupkfold_by_question_shuffled": {
+        "acc": 0.5,
+        "f1": 0.5902331691297208,
+        "auc": 0.485
+      },
+      "weight_l2": 1.0087312459945679
+    },
+    {
+      "layer": 8,
+      "groupkfold_by_question": {
+        "acc": 0.95,
+        "f1": 0.96,
+        "auc": 1.0
+      },
+      "groupkfold_by_question_shuffled": {
+        "acc": 0.51,
+        "f1": 0.5548747731397459,
+        "auc": 0.5117499999999999
+      },
+      "weight_l2": 0.9311599135398865
+    },
+    {
+      "layer": 9,
+      "groupkfold_by_question": {
+        "acc": 0.89,
+        "f1": 0.9094736842105263,
+        "auc": 1.0
+      },
+      "groupkfold_by_question_shuffled": {
+        "acc": 0.5200000000000001,
+        "f1": 0.5134154351395731,
+        "auc": 0.52
+      },
+      "weight_l2": 0.9140022993087769
+    },
+    {
+      "layer": 10,
+      "groupkfold_by_question": {
+        "acc": 0.95,
+        "f1": 0.96,
+        "auc": 1.0
+      },
+      "groupkfold_by_question_shuffled": {
+        "acc": 0.49000000000000005,
+        "f1": 0.42590627763041555,
+        "auc": 0.5035000000000001
+      },
+      "weight_l2": 0.8728685975074768
+    },
+    {
+      "layer": 11,
+      "groupkfold_by_question": {
+        "acc": 1.0,
+        "f1": 1.0,
+        "auc": 1.0
+      },
+      "groupkfold_by_question_shuffled": {
+        "acc": 0.51,
+        "f1": 0.5114035087719299,
+        "auc": 0.52025
+      },
+      "weight_l2": 0.8363379836082458
+    },
+    {
+      "layer": 12,
+      "groupkfold_by_question": {
+        "acc": 1.0,
+        "f1": 1.0,
+        "auc": 1.0
+      },
+      "groupkfold_by_question_shuffled": {
+        "acc": 0.52,
+        "f1": 0.4533479532163742,
+        "auc": 0.5362500000000001
+      },
+      "weight_l2": 0.8003151416778564
+    },
+    {
+      "layer": 13,
+      "groupkfold_by_question": {
+        "acc": 0.8400000000000001,
+        "f1": 0.8342857142857143,
+        "auc": 1.0
+      },
+      "groupkfold_by_question_shuffled": {
+        "acc": 0.52,
+        "f1": 0.49091575091575096,
+        "auc": 0.5197499999999999
+      },
+      "weight_l2": 0.8254069089889526
+    },
+    {
+      "layer": 14,
+      "groupkfold_by_question": {
+        "acc": 0.8,
+        "f1": 0.72,
+        "auc": 0.944
+      },
+      "groupkfold_by_question_shuffled": {
+        "acc": 0.5,
+        "f1": 0.5005016722408027,
+        "auc": 0.4875
+      },
+      "weight_l2": 0.8758112788200378
+    },
+    {
+      "layer": 15,
+      "groupkfold_by_question": {
+        "acc": 0.78,
+        "f1": 0.7081481481481482,
+        "auc": 0.992
+      },
+      "groupkfold_by_question_shuffled": {
+        "acc": 0.48999999999999994,
+        "f1": 0.4597435897435898,
+        "auc": 0.43000000000000005
+      },
+      "weight_l2": 0.9279502034187317
+    },
+    {
+      "layer": 16,
+      "groupkfold_by_question": {
+        "acc": 0.8,
+        "f1": 0.72,
+        "auc": 0.984
+      },
+      "groupkfold_by_question_shuffled": {
+        "acc": 0.49000000000000005,
+        "f1": 0.43242424242424243,
+        "auc": 0.487
+      },
+      "weight_l2": 0.9810166954994202
+    },
+    {
+      "layer": 17,
+      "groupkfold_by_question": {
+        "acc": 0.8,
+        "f1": 0.7157312252964426,
+        "auc": 0.9719999999999999
+      },
+      "groupkfold_by_question_shuffled": {
+        "acc": 0.5,
+        "f1": 0.4723544973544973,
+        "auc": 0.4912500000000001
+      },
+      "weight_l2": 0.9915614128112793
+    },
+    {
+      "layer": 18,
+      "groupkfold_by_question": {
+        "acc": 0.8400000000000001,
+        "f1": 0.7504761904761905,
+        "auc": 0.952
+      },
+      "groupkfold_by_question_shuffled": {
+        "acc": 0.48,
+        "f1": 0.40476190476190477,
+        "auc": 0.47450000000000003
+      },
+      "weight_l2": 0.999374508857727
+    },
+    {
+      "layer": 19,
+      "groupkfold_by_question": {
+        "acc": 0.8099999999999999,
+        "f1": 0.7266666666666667,
+        "auc": 0.954
+      },
+      "groupkfold_by_question_shuffled": {
+        "acc": 0.48,
+        "f1": 0.3894630084338636,
+        "auc": 0.47375
+      },
+      "weight_l2": 1.0210217237472534
+    },
+    {
+      "layer": 20,
+      "groupkfold_by_question": {
+        "acc": 0.78,
+        "f1": 0.7081481481481482,
+        "auc": 0.9259999999999999
+      },
+      "groupkfold_by_question_shuffled": {
+        "acc": 0.51,
+        "f1": 0.4263146167557932,
+        "auc": 0.5032500000000001
+      },
+      "weight_l2": 1.0254589319229126
+    },
+    {
+      "layer": 21,
+      "groupkfold_by_question": {
+        "acc": 0.77,
+        "f1": 0.7028571428571428,
+        "auc": 0.952
+      },
+      "groupkfold_by_question_shuffled": {
+        "acc": 0.51,
+        "f1": 0.39761904761904754,
+        "auc": 0.46824999999999994
+      },
+      "weight_l2": 1.037164330482483
+    },
+    {
+      "layer": 22,
+      "groupkfold_by_question": {
+        "acc": 0.75,
+        "f1": 0.6933333333333334,
+        "auc": 0.9640000000000001
+      },
+      "groupkfold_by_question_shuffled": {
+        "acc": 0.52,
+        "f1": 0.39675149411991517,
+        "auc": 0.49124999999999996
+      },
+      "weight_l2": 1.039043664932251
+    },
+    {
+      "layer": 23,
+      "groupkfold_by_question": {
+        "acc": 0.75,
+        "f1": 0.6933333333333334,
+        "auc": 0.944
+      },
+      "groupkfold_by_question_shuffled": {
+        "acc": 0.5,
+        "f1": 0.3786535303776683,
+        "auc": 0.48600000000000004
+      },
+      "weight_l2": 1.064016580581665
+    },
+    {
+      "layer": 24,
+      "groupkfold_by_question": {
+        "acc": 0.72,
+        "f1": 0.6580392156862744,
+        "auc": 0.9
+      },
+      "groupkfold_by_question_shuffled": {
+        "acc": 0.49000000000000005,
+        "f1": 0.31868131868131866,
+        "auc": 0.46175000000000005
+      },
+      "weight_l2": 1.0978083610534668
+    },
+    {
+      "layer": 25,
+      "groupkfold_by_question": {
+        "acc": 0.7,
+        "f1": 0.6266666666666667,
+        "auc": 0.866
+      },
+      "groupkfold_by_question_shuffled": {
+        "acc": 0.53,
+        "f1": 0.3763493859082095,
+        "auc": 0.48125
+      },
+      "weight_l2": 1.1123149394989014
+    },
+    {
+      "layer": 26,
+      "groupkfold_by_question": {
+        "acc": 0.74,
+        "f1": 0.6828070175438596,
+        "auc": 0.884
+      },
+      "groupkfold_by_question_shuffled": {
+        "acc": 0.53,
+        "f1": 0.3784552972382587,
+        "auc": 0.4699999999999999
+      },
+      "weight_l2": 1.114346981048584
+    },
+    {
+      "layer": 27,
+      "groupkfold_by_question": {
+        "acc": 0.75,
+        "f1": 0.687404718693285,
+        "auc": 0.8640000000000001
+      },
+      "groupkfold_by_question_shuffled": {
+        "acc": 0.54,
+        "f1": 0.37792092964506757,
+        "auc": 0.46325000000000005
+      },
+      "weight_l2": 1.1236581802368164
+    },
+    {
+      "layer": 28,
+      "groupkfold_by_question": {
+        "acc": 0.71,
+        "f1": 0.6433333333333333,
+        "auc": 0.8699999999999999
+      },
+      "groupkfold_by_question_shuffled": {
+        "acc": 0.54,
+        "f1": 0.37792092964506757,
+        "auc": 0.48425
+      },
+      "weight_l2": 1.1342666149139404
+    },
+    {
+      "layer": 29,
+      "groupkfold_by_question": {
+        "acc": 0.74,
+        "f1": 0.6828070175438596,
+        "auc": 0.866
+      },
+      "groupkfold_by_question_shuffled": {
+        "acc": 0.5,
+        "f1": 0.4368631368631369,
+        "auc": 0.47924999999999995
+      },
+      "weight_l2": 1.132796287536621
+    },
+    {
+      "layer": 30,
+      "groupkfold_by_question": {
+        "acc": 0.74,
+        "f1": 0.6828070175438596,
+        "auc": 0.8560000000000001
+      },
+      "groupkfold_by_question_shuffled": {
+        "acc": 0.5199999999999999,
+        "f1": 0.4388493859082094,
+        "auc": 0.4665
+      },
+      "weight_l2": 1.1515823602676392
+    },
+    {
+      "layer": 31,
+      "groupkfold_by_question": {
+        "acc": 0.77,
+        "f1": 0.775114709851552,
+        "auc": 0.86
+      },
+      "groupkfold_by_question_shuffled": {
+        "acc": 0.5,
+        "f1": 0.37416666666666665,
+        "auc": 0.45025000000000004
+      },
+      "weight_l2": 1.1638586521148682
+    },
+    {
+      "layer": 32,
+      "groupkfold_by_question": {
+        "acc": 0.8,
+        "f1": 0.8266666666666668,
+        "auc": 0.874
+      },
+      "groupkfold_by_question_shuffled": {
+        "acc": 0.5,
+        "f1": 0.39767528223410575,
+        "auc": 0.46825
+      },
+      "weight_l2": 1.1708873510360718
+    }
+  ]
+}

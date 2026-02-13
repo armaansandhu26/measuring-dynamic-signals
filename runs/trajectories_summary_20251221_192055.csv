@@ -1,0 +1,10 @@
+condition,act_key,n,mean_prob_expert,stderr_prob_expert
+ctx_expert,acts_evidence_end,100,nan,nan
+ctx_expert,acts_last,100,0.4957202076911926,4.3297806405462326e-05
+ctx_expert,acts_reverse_end,100,nan,nan
+ctx_learn,acts_evidence_end,100,nan,nan
+ctx_learn,acts_last,100,0.4955533742904663,4.812974948436022e-05
+ctx_learn,acts_reverse_end,100,nan,nan
+ctx_novice,acts_evidence_end,100,nan,nan
+ctx_novice,acts_last,100,0.49560296535491943,4.702400183305144e-05
+ctx_novice,acts_reverse_end,100,nan,nan
